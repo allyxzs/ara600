@@ -1,0 +1,92 @@
+{
+  "descricao": "Coleta pedidos, confere estoque e pagamentos em paralelo, emite faturas e avisa a equipe. Exemplo fictício, usado pela demo e pelos testes — nenhuma conexão real é feita.",
+  "nome": "Publicação da manhã",
+  "nos": [
+    {
+      "acao": "listar",
+      "duracao_segundos": 4,
+      "falhas_simuladas": 1,
+      "id": "coletar-pedidos",
+      "parametros": {
+        "limite": 50,
+        "token": "defina-no-seu-ambiente-1234"
+      },
+      "servico": "api-pedidos",
+      "tentativas": 3
+    },
+    {
+      "acao": "conferir",
+      "depende_de": [
+        "coletar-pedidos"
+      ],
+      "duracao_segundos": 3,
+      "id": "validar-estoque",
+      "servico": "estoque",
+      "tentativas": 2
+    },
+    {
+      "acao": "conciliar",
+      "depende_de": [
+        "coletar-pedidos"
+      ],
+      "duracao_segundos": 5,
+      "falhas_simuladas": 1,
+      "id": "conferir-pagamentos",
+      "parametros": {
+        "chave_api": "defina-no-seu-ambiente-9876",
+        "conta": "caixa-principal"
+      },
+      "servico": "pagamentos",
+      "tentativas": 2
+    },
+    {
+      "acao": "emitir",
+      "depende_de": [
+        "validar-estoque",
+        "conferir-pagamentos"
+      ],
+      "duracao_segundos": 6,
+      "id": "emitir-faturas",
+      "servico": "faturamento",
+      "tentativas": 2
+    },
+    {
+      "acao": "gravar",
+      "depende_de": [
+        "emitir-faturas"
+      ],
+      "duracao_segundos": 2,
+      "id": "atualizar-planilha",
+      "servico": "planilha"
+    },
+    {
+      "acao": "enviar",
+      "depende_de": [
+        "emitir-faturas"
+      ],
+      "duracao_segundos": 3,
+      "id": "enviar-emails",
+      "servico": "email",
+      "tentativas": 3
+    },
+    {
+      "acao": "publicar",
+      "depende_de": [
+        "atualizar-planilha",
+        "enviar-emails"
+      ],
+      "duracao_segundos": 1,
+      "id": "avisar-equipe",
+      "servico": "chat"
+    },
+    {
+      "acao": "guardar",
+      "depende_de": [
+        "avisar-equipe"
+      ],
+      "duracao_segundos": 2,
+      "id": "arquivar",
+      "servico": "arquivo"
+    }
+  ]
+}
