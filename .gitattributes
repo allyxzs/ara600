@@ -1,0 +1,4 @@
+*.go linguist-language=Go
+bin/ara600 linguist-language=Go
+tools/*.py linguist-vendored
+assets/*.svg linguist-vendored
