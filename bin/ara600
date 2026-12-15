@@ -1,0 +1,10 @@
+#!/bin/sh
+# Lançador do ARA 600 — compila o binário Go na primeira chamada
+# (e quando o código muda) e executa a partir do diretório atual.
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$ROOT/bin/.ara600-bin"
+if [ ! -x "$BIN" ] || [ -n "$(find "$ROOT" -maxdepth 1 -name '*.go' -newer "$BIN" -print -quit)" ]; then
+  (cd "$ROOT" && go build -o "$BIN" .)
+fi
+exec "$BIN" "$@"
