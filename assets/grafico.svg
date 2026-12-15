@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-label="Diagrama de vias do workflow Publicação da manhã">
+<rect width="960" height="460" fill="#17211c"/>
+<rect x="14" y="14" width="932" height="432" rx="14" fill="none" stroke="#c9a227" stroke-width="2"/>
+<text x="480" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#f2e7c9">ARA 600 — Publicação da manhã</text>
+<text x="480" y="68" text-anchor="middle" font-family="monospace" font-size="13" fill="#b9c4b4">8 estações · 6 níveis · caminho crítico 21s (vermelho) · simulação 30s com 2 retries</text>
+<path d="M 188 182 C 222 182, 176 123, 210 123" fill="none" stroke="#8fa393" stroke-width="2"/>
+<circle cx="210" cy="123" r="4" fill="#8fa393"/>
+<path d="M 188 182 C 222 182, 176 241, 210 241" fill="none" stroke="#d64541" stroke-width="4"/>
+<circle cx="210" cy="241" r="4" fill="#d64541"/>
+<path d="M 328 123 C 362 123, 317 182, 351 182" fill="none" stroke="#8fa393" stroke-width="2"/>
+<circle cx="351" cy="182" r="4" fill="#8fa393"/>
+<path d="M 328 241 C 362 241, 317 182, 351 182" fill="none" stroke="#d64541" stroke-width="4"/>
+<circle cx="351" cy="182" r="4" fill="#d64541"/>
+<path d="M 469 182 C 503 182, 457 123, 491 123" fill="none" stroke="#8fa393" stroke-width="2"/>
+<circle cx="491" cy="123" r="4" fill="#8fa393"/>
+<path d="M 469 182 C 503 182, 457 241, 491 241" fill="none" stroke="#d64541" stroke-width="4"/>
+<circle cx="491" cy="241" r="4" fill="#d64541"/>
+<path d="M 609 123 C 643 123, 598 182, 632 182" fill="none" stroke="#8fa393" stroke-width="2"/>
+<circle cx="632" cy="182" r="4" fill="#8fa393"/>
+<path d="M 609 241 C 643 241, 598 182, 632 182" fill="none" stroke="#d64541" stroke-width="4"/>
+<circle cx="632" cy="182" r="4" fill="#d64541"/>
+<path d="M 750 182 C 784 182, 738 182, 772 182" fill="none" stroke="#d64541" stroke-width="4"/>
+<circle cx="772" cy="182" r="4" fill="#d64541"/>
+<rect x="70" y="155" width="118" height="54" rx="8" fill="#3a2723" stroke="#d64541" stroke-width="2"/>
+<circle cx="84" cy="171" r="6" fill="#57c46a" stroke="#0e1511" stroke-width="2"/>
+<text x="96" y="175" font-family="monospace" font-size="11" font-weight="bold" fill="#f2e7c9">coletar-pedidos</text>
+<text x="80" y="195" font-family="monospace" font-size="11" fill="#b9c4b4">api-pedidos.listar · 4s</text>
+<rect x="210" y="96" width="118" height="54" rx="8" fill="#22352a" stroke="#c9a227" stroke-width="2"/>
+<circle cx="224" cy="112" r="6" fill="#57c46a" stroke="#0e1511" stroke-width="2"/>
+<text x="236" y="116" font-family="monospace" font-size="11" font-weight="bold" fill="#f2e7c9">validar-estoque</text>
+<text x="220" y="136" font-family="monospace" font-size="11" fill="#b9c4b4">estoque.conferir · 3s</text>
+<rect x="210" y="214" width="118" height="54" rx="8" fill="#3a2723" stroke="#d64541" stroke-width="2"/>
+<circle cx="224" cy="230" r="6" fill="#57c46a" stroke="#0e1511" stroke-width="2"/>
+<text x="236" y="234" font-family="monospace" font-size="11" font-weight="bold" fill="#f2e7c9">conferir-pagamentos</text>
+<text x="220" y="254" font-family="monospace" font-size="11" fill="#b9c4b4">pagamentos.conciliar · 5s</text>
+<rect x="351" y="155" width="118" height="54" rx="8" fill="#3a2723" stroke="#d64541" stroke-width="2"/>
+<circle cx="365" cy="171" r="6" fill="#57c46a" stroke="#0e1511" stroke-width="2"/>
+<text x="377" y="175" font-family="monospace" font-size="11" font-weight="bold" fill="#f2e7c9">emitir-faturas</text>
+<text x="361" y="195" font-family="monospace" font-size="11" fill="#b9c4b4">faturamento.emitir · 6s</text>
+<rect x="491" y="96" width="118" height="54" rx="8" fill="#22352a" stroke="#c9a227" stroke-width="2"/>
+<circle cx="505" cy="112" r="6" fill="#57c46a" stroke="#0e1511" stroke-width="2"/>
+<text x="517" y="116" font-family="monospace" font-size="11" font-weight="bold" fill="#f2e7c9">atualizar-planilha</text>
+<text x="501" y="136" font-family="monospace" font-size="11" fill="#b9c4b4">planilha.gravar · 2s</text>
+<rect x="491" y="214" width="118" height="54" rx="8" fill="#3a2723" stroke="#d64541" stroke-width="2"/>
+<circle cx="505" cy="230" r="6" fill="#57c46a" stroke="#0e1511" stroke-width="2"/>
+<text x="517" y="234" font-family="monospace" font-size="11" font-weight="bold" fill="#f2e7c9">enviar-emails</text>
+<text x="501" y="254" font-family="monospace" font-size="11" fill="#b9c4b4">email.enviar · 3s</text>
+<rect x="632" y="155" width="118" height="54" rx="8" fill="#3a2723" stroke="#d64541" stroke-width="2"/>
+<circle cx="646" cy="171" r="6" fill="#57c46a" stroke="#0e1511" stroke-width="2"/>
+<text x="658" y="175" font-family="monospace" font-size="11" font-weight="bold" fill="#f2e7c9">avisar-equipe</text>
+<text x="642" y="195" font-family="monospace" font-size="11" fill="#b9c4b4">chat.publicar · 1s</text>
+<rect x="772" y="155" width="118" height="54" rx="8" fill="#3a2723" stroke="#d64541" stroke-width="2"/>
+<circle cx="786" cy="171" r="6" fill="#57c46a" stroke="#0e1511" stroke-width="2"/>
+<text x="798" y="175" font-family="monospace" font-size="11" font-weight="bold" fill="#f2e7c9">arquivar</text>
+<text x="782" y="195" font-family="monospace" font-size="11" fill="#b9c4b4">arquivo.guardar · 2s</text>
+<text x="480" y="428" text-anchor="middle" font-family="monospace" font-size="12" fill="#8fa393">ordem: coletar-pedidos → validar-estoque → conferir-pagamentos → emitir-faturas → atualizar-planilha → enviar-emails → avisar-equipe → arquivar</text>
+</svg>
